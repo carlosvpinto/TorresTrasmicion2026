@@ -29,8 +29,17 @@ document.addEventListener("DOMContentLoaded", () => {
          { src: "imagenes/san_fernando1-2/torre4.jpeg", description: "Torre 4", week: 1 },
          { src: "imagenes/san_fernando1-2/torre5-a.jpeg", description: "Torre 5 Antes", week: 1 },
          { src: "imagenes/san_fernando1-2/torre5.jpeg", description: "Torre 5", week: 1 },
-         
 
+          { src: "imagenes/san_fernando1-2/torre6-a.jpeg", description: "Torre 6 Antes", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre6.jpeg", description: "Torre 6", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre7-a.jpeg", description: "Torre 7 Antes", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre7.jpeg", description: "Torre 7", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre8-a.jpeg", description: "Torre 8 Antes", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre8.jpeg", description: "Torre 8", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre9-a.jpeg", description: "Torre 9 Antes", week: 1 },
+         { src: "imagenes/san_fernando1-2/torre9.jpeg", description: "Torre 9", week: 1 },
+    
+        
 
 
     ];
