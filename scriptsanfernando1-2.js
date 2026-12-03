@@ -58,8 +58,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // =========================================================
     const videos = [
         // Ejemplo de estructura para Semana 1:
-         { src: "videos/san_fernando1-2/videoTorre1.mp4", description: "Video Limpieza Torre 1", week: 1 },
-         { src: "videos/san_fernando1-2/videoTorre2.mp4", description: "Video Limpieza Torre 2", week: 1 },
+         { src: "videos/San_fernando1_2/videoTorre1.mp4", description: "Video Limpieza Torre 1", week: 1 },
+         { src: "videos/San_fernando1_2/videoTorre2.mp4", description: "Video Limpieza Torre 2", week: 1 },
     ];
 
     // Generar los botones de filtro dinámicamente
