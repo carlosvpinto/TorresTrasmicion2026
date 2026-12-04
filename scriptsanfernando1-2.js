@@ -39,6 +39,14 @@ document.addEventListener("DOMContentLoaded", () => {
          { src: "imagenes/san_fernando1-2/torre9-a.jpeg", description: "Torre 9 Antes", week: 1 },
          { src: "imagenes/san_fernando1-2/torre9.jpeg", description: "Torre 9", week: 1 },
     
+         // Nuevas imágenes agregadas:
+            { src: "imagenes/san_fernando1-2/torre10-a.jpeg", description: "Torre 10 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre10.jpeg", description: "Torre 10", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre11-a.jpeg", description: "Torre 11 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre11.jpeg", description: "Torre 11", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre12-a.jpeg", description: "Torre 12 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre12.jpeg", description: "Torre 12", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre13-a.jpeg", description: "Torre 13 Antes", week: 1 },
         
 
 
@@ -61,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
          { src: "videos/San_Fernando1-2/videoTorre1.mp4", description: "Video Limpieza Torre 1", week: 1 },
          { src: "videos/San_Fernando1-2/videoTorre2.mp4", description: "Video Limpieza Torre 2", week: 1 },
 
-         
+
     ];
 
     // Generar los botones de filtro dinámicamente
