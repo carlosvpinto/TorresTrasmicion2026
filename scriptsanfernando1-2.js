@@ -59,6 +59,8 @@ document.addEventListener("DOMContentLoaded", () => {
         // Ejemplo de estructura para Semana 1:
          { src: "imagenes/san_fernando1-2/tramo3-4.jpeg", description: "Vano 3-4", week: 1 },
          { src: "imagenes/san_fernando1-2/tramo4-5.jpeg", description: "Vano 4-5", week: 1 },
+         { src: "imagenes/san_fernando1-2/tramo6-7.jpeg", description: "Vano 6-7", week: 1 },
+         { src: "imagenes/san_fernando1-2/tramo7-8.jpeg", description: "Vano 7-8", week: 1 },
     ];
 
     // =========================================================
