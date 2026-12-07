@@ -70,6 +70,7 @@ document.addEventListener("DOMContentLoaded", () => {
          { src: "imagenes/san_fernando1-2/tramo4-5.jpeg", description: "Vano 4-5", week: 1 },
          { src: "imagenes/san_fernando1-2/tramo6-7.jpeg", description: "Vano 6-7", week: 1 },
          { src: "imagenes/san_fernando1-2/tramo7-8.jpeg", description: "Vano 7-8", week: 1 },
+         { src: "imagenes/san_fernando1-2/tramo15-16.jpeg", description: "Vano 15-16", week: 1 },
     ];
 
     // =========================================================
