@@ -48,15 +48,27 @@ document.addEventListener("DOMContentLoaded", () => {
             { src: "imagenes/san_fernando1-2/torre12.jpeg", description: "Torre 12", week: 1 },
             { src: "imagenes/san_fernando1-2/torre13-a.jpeg", description: "Torre 13 Antes", week: 1 },
 
-            { src: "imagenes/san_fernando1-2/torre14.jpeg", description: "Torre 14", week: 1 },
+           { src: "imagenes/san_fernando1-2/torre14.jpeg", description: "Torre 14", week: 1 },
             { src: "imagenes/san_fernando1-2/torre15-a.jpeg", description: "Torre 15 Antes", week: 1 },
             { src: "imagenes/san_fernando1-2/torre15.jpeg", description: "Torre 15", week: 1 },
             { src: "imagenes/san_fernando1-2/torre16-a.jpeg", description: "Torre 16 Antes", week: 1 },
             { src: "imagenes/san_fernando1-2/torre16.jpeg", description: "Torre 16", week: 1 },
             { src: "imagenes/san_fernando1-2/torre17-a.jpeg", description: "Torre 17 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre18-a.jpeg", description: "Torre 18 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre18.jpeg", description: "Torre 18", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre19-a.jpeg", description: "Torre 19 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre19.jpeg", description: "Torre 19", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre20.jpeg", description: "Torre 20", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre21.jpeg", description: "Torre 21", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre22-a.jpeg", description: "Torre 22 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre22.jpeg", description: "Torre 22", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre23-a.jpeg", description: "Torre 23 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre23.jpeg", description: "Torre 23", week: 1 },
             { src: "imagenes/san_fernando1-2/torre24-a.jpeg", description: "Torre 24 Antes", week: 1 },
             { src: "imagenes/san_fernando1-2/torre24.jpeg", description: "Torre 24", week: 1 },
-                
+            { src: "imagenes/san_fernando1-2/torre25-a.jpeg", description: "Torre 25 Antes", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre25.jpeg", description: "Torre 25", week: 1 },
+            { src: "imagenes/san_fernando1-2/torre26-a.jpeg", description: "Torre 26 Antes", week: 1 },
 
 
     ];
